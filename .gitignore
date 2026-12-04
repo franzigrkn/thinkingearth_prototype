@@ -1,4 +1,7 @@
 .venv
 *.h5
 /check_data/e2cc_exports/
+/check_data/e2cc_exports_old/
+/check_data/predictions/
+/check_data/predictions_old/
 /deploy/systemd/streaming.env
